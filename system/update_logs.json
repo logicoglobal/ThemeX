@@ -1,0 +1,17 @@
+[
+    {
+        "date": "2025-12-25 12:53:10",
+        "from": "1.0.0",
+        "to": "1.0.2",
+        "status": "error",
+        "changes": [
+            "Fixed login bug",
+            "Updated admin dashboard styles",
+            "Improved sidebar toggle behavior",
+            "Updated jQuery to latest version"
+        ],
+        "message": "ZIP download failed",
+        "error_time": "2025-12-25 12:53:12",
+        "rollback_status": "not_attempted"
+    }
+]
