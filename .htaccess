@@ -1,0 +1,10 @@
+RewriteEngine On
+RewriteBase /admin-panel/
+
+# Remove trailing slash
+RewriteRule ^(.*)/$ $1 [L,R=301]
+
+# Handle clean URLs - don't rewrite existing files or directories
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^(.*)$ index.php?path=$1 [L,QSA]
